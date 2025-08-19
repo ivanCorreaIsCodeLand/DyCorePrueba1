@@ -1,0 +1,41 @@
+/* Fondo general */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f0f4f8; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c3e50;
+}
+
+.app-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 40px;
+  background-color: #87acf7; 
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0);
+}
+
+h1 {
+  font-size: 3em;
+  margin-bottom: 15px;
+  text-align: center;
+  color: black;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 2em;
+  margin-bottom: 25px;
+  text-align: center;
+  color:black;
+  font-weight: 600;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 1.2em;
+  margin-bottom: 20px;
+  font-weight: 500;
+  color:black;
+}
